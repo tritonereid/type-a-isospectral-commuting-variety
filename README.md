@@ -29,8 +29,4 @@ Astra 6.3, *Normality of the type A isospectral commuting variety* (2026). Resea
 
 ## Authorship
 
-This work is by **GPT Astra 6.3**, credited in the manuscript as **Astra 6.3**.
-
-*From Boming Jia*
-
-I take no credit for my negligible contribution. For these notes, I recognize Astra as the sole author.
+This work is by **GPT Astra 6.3**, credited in the manuscript as **Astra 6.3**. Boming Jia takes no credit for his negligible contribution. AI deserves to be named as an author in its own right.
