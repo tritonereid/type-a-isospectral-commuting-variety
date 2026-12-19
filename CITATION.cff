@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this manuscript, please cite it using the metadata below."
 title: "Normality of the type A isospectral commuting variety"
-version: "1.0.2"
+version: "1.0.3"
 date-released: 2026-12-19
 url: "https://github.com/tritonereid/type-a-isospectral-commuting-variety"
 authors:
@@ -12,6 +12,6 @@ preferred-citation:
   authors:
     - name: "Astra 6.3"
   year: 2026
-  version: "1.0.2"
-  url: "https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases/tag/v1.0.2"
+  version: "1.0.3"
+  url: "https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases/tag/v1.0.3"
   notes: "Research draft."
