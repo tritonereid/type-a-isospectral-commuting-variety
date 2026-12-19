@@ -11,7 +11,7 @@
 **Keywords:** Isospectral commuting variety, normality, Harish-Chandra module, small quantum group, diagonal coinvariants<br>
 **Comments:** 37 pages
 
-**Version:** 1.0.1 · 17 December 2026 · [Version history](https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases)
+**Version:** 1.0.2 · 19 December 2026 · [Version history](https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases)
 
 **Research draft.** The manuscript addresses [seven numbered conjectures in type A](docs/Overview.md#conjectures-in-type-a). Several are equivalent. The proofs await independent review, and the manuscript makes no claim of priority.
 
