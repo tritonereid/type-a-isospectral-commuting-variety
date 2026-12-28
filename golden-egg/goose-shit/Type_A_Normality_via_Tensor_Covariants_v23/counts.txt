@@ -1,0 +1,5 @@
+Identical declaration already in Lean or mathlib, Subalgebra.inclusion.congr_simp in Proof.V19Ideal.
+Identical declaration already in Lean or mathlib, PiTensorProduct.isEmptyEquiv.congr_simp in Proof.V19CxPiMul.
+Identical declaration already in Lean or mathlib, Ideal.under.eq_1 in Proof.V19CxValuate.
+Identical declaration already in Lean or mathlib, Ideal.quotientInfRingEquivPiQuotient.congr_simp in Proof.V19DepthJet.
+PASS. 4 distinct declarations already present before project replay.

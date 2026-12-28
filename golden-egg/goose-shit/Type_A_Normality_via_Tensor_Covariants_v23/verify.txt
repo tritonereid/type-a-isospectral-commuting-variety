@@ -1,0 +1,153 @@
+PASS. Direct imports of all 1378 modules stay within the project, Lean and mathlib.
+IsoComm.V23.Main.normality uses 11406 project declarations including itself.
+Found IsoComm.V23.BaseOpen.direct_extension
+Found IsoComm.V23.Induction.iso
+Found IsoComm.V23.Induction.layer
+Found IsoComm.V23.TestPush.obstruction_zero
+Found IsoComm.V23.Forward.obstruction_zero
+Found IsoComm.V23.FiberBound.push5_top
+Found IsoComm.V23.DirectProof.surjective
+Found IsoComm.V23.Last.top_of_surj
+Found IsoComm.V23.RationalGL.normalization
+Found IsoComm.normal_of_top
+Found IsoComm.V23.Scalars.normal_down
+Found IsoComm.V23.DirectProof.normal
+Found IsoComm.V23.DirectProof.closed
+Found IsoComm.V23.DirectProof.geometric
+Found IsoComm.V23.Scalars.faithfullyFlat
+Found IsoComm.V23.FiberBound.affine_top_of_iso
+Found IsoComm.V23.DirectProof.entries
+Found IsoComm.V23.FiberBound.strict_bound
+Found IsoComm.Cov.coefficients_descend
+Found IsoComm.Cov.normal_of_vanishing
+Excluded IsoComm.theorem11
+Excluded IsoComm.theorem11_equations
+Excluded IsoComm.V19.Hilb.Compare.iso
+Excluded IsoComm.V23.Sheaves.comparison
+Excluded IsoComm.V23.Sheaves.geometricComparison
+Excluded IsoComm.V23.Layers.comparison
+Excluded IsoComm.V23.FiberBound.normal_via_geometric
+Excluded IsoComm.V23.theorem52
+Excluded IsoComm.V23.Hartogs.theorem52
+PASS. Checked the proof route and axioms of IsoComm.V23.Main.normality.
+IsoComm.V23.Main.rings uses 11407 project declarations including itself.
+Found IsoComm.V23.BaseOpen.direct_extension
+Found IsoComm.V23.Induction.iso
+Found IsoComm.V23.Induction.layer
+Found IsoComm.V23.TestPush.obstruction_zero
+Found IsoComm.V23.Forward.obstruction_zero
+Found IsoComm.V23.FiberBound.push5_top
+Found IsoComm.V23.DirectProof.surjective
+Found IsoComm.V23.Last.top_of_surj
+Found IsoComm.V23.RationalGL.normalization
+Found IsoComm.normal_of_top
+Found IsoComm.V23.Scalars.normal_down
+Found IsoComm.V23.DirectProof.normal
+Found IsoComm.V23.DirectProof.closed
+Found IsoComm.V23.DirectProof.geometric
+Found IsoComm.V23.Scalars.faithfullyFlat
+Found IsoComm.V23.FiberBound.affine_top_of_iso
+Found IsoComm.V23.DirectProof.entries
+Found IsoComm.V23.FiberBound.strict_bound
+Found IsoComm.Cov.coefficients_descend
+Found IsoComm.Cov.normal_of_vanishing
+Excluded IsoComm.theorem11
+Excluded IsoComm.theorem11_equations
+Excluded IsoComm.V19.Hilb.Compare.iso
+Excluded IsoComm.V23.Sheaves.comparison
+Excluded IsoComm.V23.Sheaves.geometricComparison
+Excluded IsoComm.V23.Layers.comparison
+Excluded IsoComm.V23.FiberBound.normal_via_geometric
+Excluded IsoComm.V23.theorem52
+Excluded IsoComm.V23.Hartogs.theorem52
+PASS. Checked the proof route and axioms of IsoComm.V23.Main.rings.
+IsoComm.V23.Main.theorem52 uses 11519 project declarations including itself.
+Found IsoComm.V23.BaseOpen.direct_extension
+Found IsoComm.V23.Induction.iso
+Found IsoComm.V23.Induction.layer
+Found IsoComm.V23.TestPush.obstruction_zero
+Found IsoComm.V23.Forward.obstruction_zero
+Found IsoComm.V23.FiberBound.push5_top
+Found IsoComm.V23.DirectProof.surjective
+Found IsoComm.V23.Last.top_of_surj
+Found IsoComm.V23.RationalGL.normalization
+Found IsoComm.normal_of_top
+Found IsoComm.V23.Scalars.normal_down
+Found IsoComm.V23.DirectProof.normal
+Found IsoComm.V23.DirectProof.closed
+Found IsoComm.V23.DirectProof.geometric
+Found IsoComm.V23.Scalars.faithfullyFlat
+Found IsoComm.V23.FiberBound.affine_top_of_iso
+Found IsoComm.V23.DirectProof.entries
+Found IsoComm.V23.FiberBound.strict_bound
+Found IsoComm.Cov.coefficients_descend
+Found IsoComm.Cov.normal_of_vanishing
+Found IsoComm.V23.Triples.codimension
+Found IsoComm.V23.Hartogs.affine
+Found IsoComm.V23.Hartogs.sl_extension
+Found IsoComm.V23.Hartogs.sl_height_one
+Found IsoComm.V23.Hartogs.lift_height
+Excluded IsoComm.theorem11
+Excluded IsoComm.theorem11_equations
+Excluded IsoComm.V19.Hilb.Compare.iso
+Excluded IsoComm.V23.Sheaves.comparison
+Excluded IsoComm.V23.Sheaves.geometricComparison
+Excluded IsoComm.V23.Layers.comparison
+Excluded IsoComm.V23.FiberBound.normal_via_geometric
+Excluded IsoComm.V23.theorem52
+Excluded IsoComm.V23.Hartogs.theorem52
+PASS. Checked the proof route and axioms of IsoComm.V23.Main.theorem52.
+def IsoComm.NormalStalks.{u_1} : (A : Type u_1) → [CommRing A] → Prop :=
+fun A [CommRing A] =>
+  ∀ (p : PrimeSpectrum A),
+    IsDomain ↑((AlgebraicGeometry.Spec.structureSheaf A).presheaf.stalk p) ∧
+      IsIntegrallyClosed ↑((AlgebraicGeometry.Spec.structureSheaf A).presheaf.stalk p)
+@[reducible] def IsoComm.V23.glRing : ℕ → Type :=
+fun n => IsoComm.Points.Polys n ⧸ IsoComm.V23.closureIdeal (IsoComm.V23.glImage n)
+@[reducible] def IsoComm.V23.slRing : ℕ → Type :=
+fun n => IsoComm.Points.Polys n ⧸ IsoComm.V23.closureIdeal (IsoComm.V23.slImage n)
+def IsoComm.Extension.{u_1, u_2} : {A : Type u_1} →
+  [CommRing A] → {ι : Type u_2} → [Finite ι] → (ι → A) → (ι → A) → Prop :=
+fun {A} [CommRing A] {ι} [Finite ι] a b =>
+  Function.Bijective
+    ⇑(CategoryTheory.ConcreteCategory.hom
+        ((AlgebraicGeometry.Spec.structureSheaf A).obj.map (CategoryTheory.homOfLE ⋯).op))
+IsoComm.V23.param_coordinates {n : ℕ} (p : IsoComm.Param n) :
+  have z := IsoComm.Points.entries (IsoComm.Density.diagPoint p);
+  IsoComm.Points.matA z = ↑p.1 * Matrix.diagonal p.2.1 * ↑p.1⁻¹ ∧
+    IsoComm.Points.matB z = ↑p.1 * Matrix.diagonal p.2.2 * ↑p.1⁻¹ ∧
+      IsoComm.Points.eig1 z = p.2.1 ∧ IsoComm.Points.eig2 z = p.2.2
+IsoComm.V23.traceless_iff {n : ℕ} (p : IsoComm.Param n) : IsoComm.Traceless p ↔ ∑ i, p.2.1 i = 0 ∧ ∑ i, p.2.2 i = 0
+IsoComm.V23.closure_support {n : ℕ} (S : Set (PrimeSpectrum (IsoComm.Points.Polys n))) :
+  PrimeSpectrum.zeroLocus ↑(IsoComm.V23.closureIdeal S) = closure S
+IsoComm.V23.closure_reduced {n : ℕ} (S : Set (PrimeSpectrum (IsoComm.Points.Polys n))) :
+  (IsoComm.V23.closureIdeal S).IsRadical
+IsoComm.V23.BaseOpen.direct_extension {n m : ℕ} (hn : 1 ≤ n + m) :
+  ∃! g,
+    (IsoComm.V23.Induction.here n m 1).mapIso g = IsoComm.V23.BaseOpen.directFirst n m ∧
+      IsoComm.V23.Induction.compatible (CategoryTheory.Functor.id (IsoComm.V23.Induction.ambient n m)) g.hom
+IsoComm.V23.DirectProof.geometric {n m : ℕ} (hn : 1 ≤ n + m) :
+  IsoComm.V23.Sheaves.covariants n m ≅ IsoComm.V23.Sheaves.push5 n m
+IsoComm.V23.FiberBound.push5_top (n m : ℕ) (hm : 0 < m) :
+  CategoryTheory.Limits.IsZero
+    ((DerivedCategory.homologyFunctor (AlgebraicGeometry.Spec ↧(IsoComm.V19.Hilb.R n m)).Modules ↑m).obj
+      (IsoComm.V23.Sheaves.push5 n m))
+IsoComm.V23.DirectProof.surjective (n m : ℕ) : Function.Surjective ⇑((IsoComm.V19.Cx.covCube n (m + 1)).d m)
+IsoComm.V23.DirectProof.entries (n : ℕ) : IsoComm.Cov.EntrySpanning (IsoComm.rho n)
+IsoComm.V23.DirectProof.normal (n : ℕ) : IsIntegrallyClosed ↥(IsoComm.Coord n)
+IsoComm.V23.DirectProof.normalization (n : ℕ) : Function.Bijective ⇑(IsoComm.V23.pull n)
+IsoComm.V23.Main.normality (n : ℕ) (hn : 0 < n) :
+  IsoComm.NormalStalks (IsoComm.V23.glRing n) ∧ IsoComm.NormalStalks (IsoComm.V23.slRing n)
+IsoComm.V23.Main.rings (n : ℕ) (hn : 0 < n) :
+  (IsDomain (IsoComm.V23.glRing n) ∧ IsIntegrallyClosed (IsoComm.V23.glRing n)) ∧
+    IsDomain (IsoComm.V23.slRing n) ∧ IsIntegrallyClosed (IsoComm.V23.slRing n)
+IsoComm.V23.Main.theorem52 (n : ℕ) (hn : 0 < n) :
+  IsoComm.NormalStalks (IsoComm.V23.glRing n) ∧
+    IsoComm.NormalStalks (IsoComm.V23.slRing n) ∧
+      IsoComm.Extension (IsoComm.Points.eig1 (IsoComm.V23.glCoordinates n))
+          (IsoComm.Points.eig2 (IsoComm.V23.glCoordinates n)) ∧
+        IsoComm.Extension (IsoComm.Points.eig1 (IsoComm.V23.slCoordinates n))
+          (IsoComm.Points.eig2 (IsoComm.V23.slCoordinates n))
+'IsoComm.V23.Main.normality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsoComm.V23.Main.rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsoComm.V23.Main.theorem52' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective -> DirectProof.geometric -> DirectProof.extension -> BaseOpen.directFirst
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective -> DirectProof.geometric -> DirectProof.extension -> DirectProof.extension._proof_5 -> BaseOpen.direct_extension -> Induction.iso -> Induction.global -> Induction.exists_lift -> Induction.step -> Induction.layer
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective -> DirectProof.geometric -> DirectProof.extension -> DirectProof.extension._proof_5 -> BaseOpen.direct_extension -> Induction.iso -> Layers.unique
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective -> DirectProof.geometric -> DirectProof.extension -> DirectProof.extension._proof_5 -> BaseOpen.direct_extension -> Induction.iso -> Induction.global -> Induction.exists_lift -> Induction.step -> Induction.layer -> TestPush.obstruction_zero
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective -> DirectProof.geometric -> DirectProof.extension -> DirectProof.extension._proof_5 -> BaseOpen.direct_extension -> Induction.iso -> Induction.global -> Induction.exists_lift -> Induction.step -> Induction.layer -> Forward.obstruction_zero
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective -> FiberBound.affine_top_of_iso -> FiberBound.covariants_top_of_iso -> FiberBound.push5_top -> FiberBound.global_zero -> FiberBound.above_partition -> IsoComm.V19.Hilb.Glued.dimension_fiber
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective -> FiberBound.affine_top_of_iso -> FiberBound.covariants_top_of_iso -> FiberBound.push5_top -> FiberBound.global_zero -> FiberBound.above_partition
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective -> FiberBound.affine_top_of_iso -> FiberBound.covariants_top_of_iso -> FiberBound.push5_top -> FiberBound.global_zero -> FiberBound.strict_bound
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.surjective
+Main.normality -> DirectProof.closed -> DirectProof.normal -> Last.top_of_surj
+Main.normality -> DirectProof.closed -> DirectProof.normal -> IsoComm.normal_of_top -> IsoComm.invariant_descent
+Main.normality -> DirectProof.closed -> DirectProof.normal -> IsoComm.normal_of_top -> IsoComm.Cov.normal_of_vanishing -> IsoComm.Cov.coefficients_descend
+Main.normality -> DirectProof.closed -> DirectProof.normal -> DirectProof.entries -> RationalGL.normalization
+Main.normality -> Scalars.normal_down -> Scalars.overSL -> Scalars.projection -> Scalars.product
+Main.normality -> Scalars.normal_down -> Scalars.faithfullyFlat
+PASS. Found 15 paths from the normality proof through declaration bodies.

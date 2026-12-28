@@ -1,0 +1,2 @@
+PASS. Checked 21503 logical declarations including 16236 theorem declarations.
+Union of all axiom dependencies [Quot.sound, Classical.choice, propext]

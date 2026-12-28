@@ -1,0 +1,1 @@
+'IsoComm.V23.Paper.normality' depends on axioms: [propext, Classical.choice, Quot.sound]

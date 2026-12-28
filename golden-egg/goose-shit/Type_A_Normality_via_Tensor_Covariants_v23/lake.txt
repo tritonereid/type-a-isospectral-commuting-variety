@@ -1,0 +1,16 @@
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Lake version 5.0.0-src+8ace68f (Lean version 4.37.0)
+mathlib b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+The following files were checked by Lake with warnings treated as errors, using compiled imported modules.
+lake env lean -j1 -DwarningAsError=true Proof/Normality.lean
+PASS. Proof/Normality.lean
+lake env lean -j1 -DwarningAsError=true Paper.lean
+PASS. Paper.lean
+lake env lean -j1 -DwarningAsError=true Verify.lean
+PASS. Verify.lean
+lake env lean -j1 -DwarningAsError=true Paths.lean
+PASS. Paths.lean
+lake env lean -j1 -DwarningAsError=true Audit.lean
+PASS. Audit.lean
+lake env lean -j1 -DwarningAsError=true Proof.lean
+PASS. Proof.lean
