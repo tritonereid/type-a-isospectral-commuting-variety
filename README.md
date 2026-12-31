@@ -8,7 +8,7 @@
 **Keywords:** Isospectral commuting variety, diagonal coinvariants, affine Springer fibers, small quantum groups<br>
 **Comments:** 16 pages
 
-**Version:** 1.1.1 · 31 December 2026 · [Version history](https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases)
+**Version:** 1.1.2 · 31 December 2026 · [Version history](https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases)
 
 **Research draft.** The proofs await independent review. The manuscript makes no claim of priority.
 
@@ -60,7 +60,7 @@ By Lemma 1.3 it suffices to restrict the matrix entries of all tensor covariants
 
 The image is also stable under polynomials acting on each input. On the covariant side these polynomials separate the input values. Lemma 4.10 shows that every nonzero stable subquotient in the relevant degree contains an invariant. On the dual Procesi bundle the same operators give all evaluations from evaluation at $`1`$. The [outline](docs/Overview.md) gives the two arguments.
 
-**Other simple types.** Normality descends to Levi subgroups. Every irreducible Dynkin diagram outside type $`A`$ contains $`B_2=C_2`$, $`G_2`$ or $`D_4`$. In these cases an equivariant rational map regular in codimension one fails to extend. Section 6 proves this directly with a quadratic map in rank two and a quartic map in type $`D_4`$. By Lemma 2.1 the action on the zero fiber ring is nontrivial in every simple type outside $`A`$.
+**Other simple types.** Normality descends to Levi subgroups. Every irreducible Dynkin diagram outside type $`A`$ contains $`B_2=C_2`$, $`G_2`$ or $`D_4`$. In Section 6 the target of the rational map is the standard $`\mathrm{SO}_5`$-module in type $`B_2`$, the trace-zero complex octonions in type $`G_2`$, and the adjoint module in type $`D_4`$. The action of a root reflection on the zero weight space controls regularity in codimension one. Proposition 6.2 shows that the map does not extend. By Lemma 2.1 the action on the zero fiber ring is nontrivial in every simple type outside $`A`$.
 
 ### B. The zero fiber in type A
 
@@ -121,7 +121,7 @@ Run pdfLaTeX three times on the [single source file](source/Type_A_Isospectral_C
 
 ## Citation
 
-Astra 6.3, *Normality of the isospectral commuting variety*, v1.1.1 (2026). Research draft.
+Astra 6.3, *Normality of the isospectral commuting variety*, v1.1.2 (2026). Research draft.
 
 [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff)
 

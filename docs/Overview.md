@@ -45,9 +45,17 @@ On the fiber over $`x=y=0`$, the operators $`h_k(x,y)`$ become $`h_k(0,0)`$ time
 
 ## The other simple types, Section 6
 
-A polynomial map from $`{𝔱}^2`$ to the zero weight space of a representation gives a rational equivariant map on $`{𝔛}_G`$. Lemma 6.1 checks regularity along each divisor by conjugating a pair in a rank-one Levi subgroup. If $`{𝔛}_G`$ were normal, the map would extend. Reductivity would then lift it to the ambient space. Restriction to the diagonal would express the original polynomial as a sum of polynomial multiples of Weyl-equivariant maps.
+Let $`E`$ be a nontrivial simple $`G`$-module in which twice a root is never a weight. The Weyl group acts on the zero weight space $`E^T`$. For a root $`\alpha`$, let $`s_\alpha`$ be the reflection in $`H_\alpha=\ker\alpha`$. The root $`{𝔰𝔩}_2`$ identifies the kernel on $`E^T`$ of a nonzero root vector with the fixed space of $`s_\alpha`$.
 
-In types $`B_2`$ and $`G_2`$ the determinant times a zero weight vector in the module of highest short root contradicts this requirement. In type $`D_4`$ the quartic map of Proposition 6.2 would have to take values in the span of its two arguments when both fourth coordinates vanish. The pair $`(1,0,1,0),(0,1,1,0)`$ gives $`(1,1,-1,0)`$, outside that span.
+Lemma 6.1 applies to polynomial maps $`F`$ with $`F(H_\alpha\times H_\alpha)\subset (E^T)^{s_\alpha}`$. This condition cancels the possible simple pole of the associated rational $`G`$-equivariant map along each boundary divisor. Normality would give a regular extension. Restricting an equivariant polynomial lift to the diagonal would then express $`F`$ as a sum of polynomial multiples of Weyl-equivariant maps.
+
+| Type | Representation $`E`$ | Zero weight space |
+| --- | --- | --- |
+| $`B_2`$ | Standard representation of $`\mathrm{SO}_5`$ | A line |
+| $`G_2`$ | Trace-zero complex octonions | A line |
+| $`D_4`$ | Adjoint representation on $`{𝔰𝔬}_8`$ | $`{𝔱}`$ |
+
+In the first two cases a long root reflection fixes the line and negates any alternating form on $`{𝔱}`$. This rules out the expression of Lemma 6.1 for a nonzero alternating bilinear map. In type $`D_4`$ the fixed space is $`H_\alpha`$. When both fourth coordinates vanish, the quartic map in Proposition 6.2 would have to take values in the span of its two arguments. The pair $`(1,0,1,0),(0,1,1,0)`$ gives $`(1,1,-1,0)`$ outside that span.
 
 Lemma 6.3 pulls normality back along a smooth conjugation map. The product of $`G`$ and the variety for the Levi subgroup is closed in this pullback and has the same local dimension. Normality of the pullback identifies the two germs. Translation and dilation give normality of the entire Levi variety. The Dynkin diagrams now give Theorem 6.4.
 
