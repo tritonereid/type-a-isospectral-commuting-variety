@@ -1,54 +1,79 @@
-# Normality of the type A isospectral commuting variety
+# Outline of the proof
 
-[Abstract](../README.md#abstract) · [Read PDF](../Type_A_Isospectral_Commuting_Variety.pdf) · [TeX source](../source/Type_A_Isospectral_Commuting_Variety.tex)
+[Paper](../Type_A_Isospectral_Commuting_Variety.pdf) · [Statements and hypotheses](../README.md#main-results) · [Source](../source/Type_A_Isospectral_Commuting_Variety.tex)
 
-A pair of commuting complex $`n\times n`$ matrices has a joint spectrum of $`n`$ points in $`ℂ^2`$, counted with multiplicity. The reduced isospectral commuting variety $`𝔛_n`$ parametrizes such pairs together with an ordering of these points.
+## The zero fiber criterion and type A, Sections 1–5
 
-[Theorem 1.1](../source/Type_A_Isospectral_Commuting_Variety.tex#L109-L118) asserts normality for $`{𝔤𝔩}_n`$ and $`{𝔰𝔩}_n`$ for every $`n\geq 1`$. [Ginzburg](https://arxiv.org/abs/1108.5367v2) proved that the normalization is Gorenstein with trivial canonical sheaf. Normality identifies the variety with its normalization, proving Haiman's Gorenstein conjecture.
+For a connected complex reductive group $`G`$ with maximal torus $`T`$, Definition 1.1 realizes $`{𝔛}_G`$ as a Zariski closure. Write $`{𝔛}_G^\nu`$ for its normalization. An invariant function on the normalization restricts to a rational function on $`{𝔱}^2`$. Its monic equation restricts to a monic equation on the diagonal copy of $`{𝔱}^2`$. Hence the rational function is a polynomial.
 
-## Normality and the small quantum group
+If $`G`$ acts trivially on the coordinate ring of the scheme-theoretic zero fiber, exactness of invariants lifts every function on it to such a polynomial. Graded Nakayama gives normality. Conversely, when $`{𝔛}_G`$ is normal the Cartan coordinates generate the fiber ring, so the action is trivial. This proves Lemma 2.1.
 
-Two restrictions of $`𝔛_n`$ enter the calculation of the center. Over the zero pair, the ordered eigenvalues generate the [diagonal coinvariant ring](../source/Type_A_Isospectral_Commuting_Variety.tex#L593-L625). Over diagonal pairs, the scheme is the [reduced union of the permutation graphs](../source/Type_A_Isospectral_Commuting_Variety.tex#L631-L638). The first restriction gives the dimensions of the block centers. The second enters the trace calculation for the weight-graded principal block.
+Take $`G=\mathrm{GL}_n`$. The Cartan coordinates are the ordered joint eigenvalues $`z_i`$ of the commuting matrices $`x,y`$.
 
-Let $`n\geq 2`$ and let $`\zeta`$ have odd order $`\ell>n`$ coprime to $`n`$. For a block $`u_\zeta^\omega`$ of the small quantum group of $`{𝔰𝔩}_n`$, the multiplicities of the residues of $`\omega+\rho`$ determine a [parabolic subgroup](../source/Type_A_Isospectral_Commuting_Variety.tex#L674-L699) $`P\subset\mathrm{PGL}_n`$ with Weyl group $`W_P`$. By the [duality of Hemelsoet, Lachowska and Qi](../source/Type_A_Isospectral_Commuting_Variety.tex#L701-L710), the center is dual as an $`\mathrm{SL}_n`$-module to the $`W_P`$-invariants in the coordinate ring of the zero fiber of the normalization. The action is therefore trivial.
+By Lemma 1.3 the matrix entries of tensor covariants span $`\mathbb C[{𝔛}_n^\nu]`$. It suffices to show that their restrictions to the fiber are fixed by $`\mathrm{GL}_n`$.
 
-## Outline of the argument
+### The two input actions
 
-[Lemma 2.1](../source/Type_A_Isospectral_Commuting_Variety.tex#L165-L181) reduces normality to the triviality of the $`\mathrm{GL}_n`$-action on this fiber ring. For tensor covariants with $`m>0`$ inputs and outputs, the last cohomology of a [complex of partial matchings](../source/Type_A_Isospectral_Commuting_Variety.tex#L182-L216) measures the obstruction to spanning the covariants by insertions of matrix polynomials.
+Fix $`n`$ and let $`m>0`$. In the complex of Definition 2.2 the plane coordinates $`p_k`$ refer to the output factors. The input permutations and the operators $`h(q_j)`$ of Definition 2.4 fix the base. On the term of degree $`m`$, the latter substitute $`h(x,y)v_j`$ for the $`j`$th input. The calculation for $`m=2`$ in Example 2.5 shows that applying an input polynomial before averaging can give a nonzero invariant even when averaging alone gives zero.
 
-[Proposition 5.4](../source/Type_A_Isospectral_Commuting_Variety.tex#L547-L563) identifies the complex with a derived direct image from the isospectral Hilbert scheme. The fibers have dimension at most $`m-1`$, so the obstruction in degree $`m`$ vanishes. On the zero fiber each insertion is a scalar multiple of the identity. [Induction on the number of inputs](../source/Type_A_Isospectral_Commuting_Variety.tex#L565-L590) proves triviality and hence normality.
+### Extension in Proposition 5.1
 
-### From the principal block to all blocks
+Over the locus of distinct points, match the basis of tensors with the evaluation functionals on the orderings of the $`p_k`$. The two input actions agree. The proof first extends the maps in both directions over $`U_1`$.
 
-Let $`\check T\subset\mathrm{SL}_n`$ be the diagonal torus and $`\check\Lambda=X^*(\check T)`$. Write $`\mathrm{Fl}_{ts}^P`$ for the [affine Spaltenstein fiber](../source/Type_A_Isospectral_Commuting_Variety.tex#L755-L779) of a regular diagonal element $`s`$ multiplied by the loop parameter $`t`$. [Theorem 8.1](../source/Type_A_Isospectral_Commuting_Variety.tex#L780-L798) gives the specialization of the completed equivariant isomorphism of Bezrukavnikov, Boixeda Alvarez, Shan and Vasserot (BBASV) in every block,
+Along a stratum of codimension $`2r`$ with $`r\ge 2`$, the bounds in (8) give uniqueness. The only obstruction is a map from degree $`r-1`$ cohomology of the source to degree $`r`$ local cohomology of the target. Its image has no input invariants by Lemma 4.7 and exactness of averaging. It is preserved by the input polynomials. The two directions use this fact as follows.
 
-```math
-H^\bullet(\mathrm{Fl}_{ts}^{P},ℂ)
-\xrightarrow{\sim} Z(u_\zeta^\omega\text{-}\mathrm{mod}^{\check\Lambda}).
-```
+- **Maps to the complex of covariants.** Where the source can be nonzero the $`z_i`$ are distinct. Lemma 4.11 and (9) make the obstruction image a stable subquotient of the degree-$`r`$ term. The input polynomials project onto the summands indexed by ordered tuples of input values. The stabilizer of a tuple acts trivially on its summand. Summing translates of a nonzero element over the orbit gives a nonzero invariant, by projection back to the original summand. Lemma 4.10 therefore forces the image to vanish.
+- **Maps to the McKay transform (5).** Evaluation at $`1`$ is invariant and kills the obstruction image. The identity $`\mathrm{ev}_h(\lambda)=\mathrm{ev}_1(h\lambda)`$ gives the same conclusion for every polynomial $`h`$. Choose polynomial generators of the Procesi bundle. Lemma 4.8 applied to the locally free cokernel of the dual inclusion shows that the corresponding evaluations are jointly injective on degree-$`r`$ local cohomology.
 
-The target is the center of the category of finite-dimensional weight-graded modules. [Proposition 9.2](../source/Type_A_Isospectral_Commuting_Variety.tex#L984-L1091) treats the principal block. [Translation out of a wall](../source/Type_A_Isospectral_Commuting_Variety.tex#L1208-L1224) extends surjectivity to every block.
+### Induction in Theorem 5.2
 
-Translation by $`\lambda\in\check\Lambda`$ corresponds to shifting the grading by $`\ell\lambda`$. Taking translation invariants gives an isomorphism onto the **torus-invariant block center**. By [Corollary 7.2](../source/Type_A_Isospectral_Commuting_Variety.tex#L712-L728) this is the whole center. A dimension comparison identifies the translation invariants with the extended affine Weyl group invariants, giving [equation (16)](../source/Type_A_Isospectral_Commuting_Variety.tex#L1229-L1256),
+For $`m>0`$ the fibers of the projection to the ordered points have dimension less than $`m`$. Hence the transform has zero cohomology in degree $`m`$. The last differential is surjective. To see how the induction works, fix a summand of degree $`m-1`$. Suppose the factor of degree zero is in position $`k`$ and the basis element there is $`h\otimes e_j`$, where $`h`$ is a monomial in $`a,b`$. Its coefficient takes every input except $`v_j`$ and has every output except position $`k`$. The differential inserts
 
 ```math
-H^\bullet(\mathrm{Fl}_{ts}^P,ℂ)^{W_{\mathrm{ex}}}
-= H^\bullet(\mathrm{Fl}_{ts}^P,ℂ)^{\check\Lambda}
-\xrightarrow{a_\omega}
-Z(u_\zeta^\omega)^{\check T}
-= Z(u_\zeta^\omega).
+(-1)^{k-1}h(x,y)v_j
 ```
 
-## Conjectures in type A
+in that position. A bijection from the remaining output positions to the remaining input indices extends to a permutation by sending $`k`$ to $`j`$. This proves the induction on $`m`$, starting with the invariant functions at $`m=0`$. It gives generators of the form
 
-| Conjecture | Assertion in type A | Manuscript |
-| --- | --- | --- |
-| [Haiman 8.2](https://library.slmath.org/books/Book38/files/haiman.pdf#page=45) | $`𝔛_n`$ is Gorenstein. | [Theorem 1.1 and its consequence](../source/Type_A_Isospectral_Commuting_Variety.tex#L109-L118) |
-| [Hemelsoet–Lachowska–Qi 1.4](https://arxiv.org/abs/2612.35117v1) | $`\mathrm{SL}_n`$ acts trivially on every block center. | [Corollary 7.2](../source/Type_A_Isospectral_Commuting_Variety.tex#L712-L728) |
-| [Lachowska–Qi II, 3.14](https://arxiv.org/pdf/1703.02457v3#page=23) | $`\dim Z(u_\zeta)=\frac{1}{(n+1)\ell}\binom{(n+1)\ell}{n}`$. | [Equation (9)](../source/Type_A_Isospectral_Commuting_Variety.tex#L719-L752) |
-| [BBASV 4.2](https://doi.org/10.1017/S1474748026102011) | Specialization gives an algebra isomorphism for each weight-graded block. | [Theorem 8.1](../source/Type_A_Isospectral_Commuting_Variety.tex#L787-L794) |
-| [Lachowska–Qi I, 4.9](https://arxiv.org/pdf/1604.07380v3#page=37) | After regrading, the principal center is the sign twist of the diagonal coinvariants as a bigraded $`𝔖_n`$-module. | [Remark 11.3](../source/Type_A_Isospectral_Commuting_Variety.tex#L1329-L1342) |
+```math
+v_1\otimes\cdots\otimes v_m\longmapsto
+\bigotimes_{k=1}^m h_k(x,y)v_{\sigma(k)},\qquad
+\sigma\in{𝔖}_m,\quad h_k\in\mathbb C[a,b].
+```
 
-### Related statements
+On the fiber over $`x=y=0`$, the operators $`h_k(x,y)`$ become $`h_k(0,0)`$ times the identity. All entries restrict to polynomials in the $`z_i`$. Lemmas 1.3 and 2.1 give normality. Ginzburg’s theorem on the normalization gives the assertion on the canonical sheaf.
 
-[Corollary 11.2](../source/Type_A_Isospectral_Commuting_Variety.tex#L1297-L1327) describes multiplication on $`W_P`$-invariant diagonal harmonics by composition of commuting differential operators. The unit is $`\Delta_P`$. For $`n=3`$ the three Levi types give centers of dimensions $`16,6,1`$. For type $`(2,1)`$ the [six-dimensional algebra](../source/Type_A_Isospectral_Commuting_Variety.tex#L1344-L1355) is isomorphic to $`ℂ[\partial_{a_3},E_1]/(\partial_{a_3},E_1)^3`$.
+## The other simple types, Section 6
+
+A polynomial map from $`{𝔱}^2`$ to the zero weight space of a representation gives a rational equivariant map on $`{𝔛}_G`$. Lemma 6.1 checks regularity along each divisor by conjugating a pair in a rank-one Levi subgroup. If $`{𝔛}_G`$ were normal, the map would extend. Reductivity would then lift it to the ambient space. Restriction to the diagonal would express the original polynomial as a sum of polynomial multiples of Weyl-equivariant maps.
+
+In types $`B_2`$ and $`G_2`$ the determinant times a zero weight vector in the module of highest short root contradicts this requirement. In type $`D_4`$ the quartic map of Proposition 6.2 would have to take values in the span of its two arguments when both fourth coordinates vanish. The pair $`(1,0,1,0),(0,1,1,0)`$ gives $`(1,1,-1,0)`$, outside that span.
+
+Lemma 6.3 pulls normality back along a smooth conjugation map. The product of $`G`$ and the variety for the Levi subgroup is closed in this pullback and has the same local dimension. Normality of the pullback identifies the two germs. Translation and dilation give normality of the entire Levi variety. The Dynkin diagrams now give Theorem 6.4.
+
+## The zero fiber, block centers and affine Springer fibers, Sections 7–8
+
+For the traceless variety Hemelsoet, Lachowska and Qi identify the invariant part of the zero fiber ring with diagonal coinvariants [HLQ2, Proposition 3.6]. Theorem 5.2 and Lemma 2.1 remove the invariants. In the general linear case the scalar coordinates vanish on the zero fiber. This proves Corollary 7.2.
+
+Write $`P\subset\mathrm{PGL}_n`$ for the parabolic attached to the block. For $`p\in H^\bullet(\mathrm{PGL}_n/P,\mathbb C)`$ and a polynomial $`u(z)`$ of degree less than $`n`$ with $`u(0)=0`$, put
+
+```math
+\lambda_{p,u}(f)=\int_{\mathrm{PGL}_n/P}p\,f(a,u(a)).
+```
+
+By apolarity, $`\lambda_{1,0}`$ spans the line of the partial Vandermonde. The commuting operators of [HLQ2, Proposition 4.1] generate the dual from this line. Exponentiating the polarizations gives substitution of $`b+u(a)`$ for $`b`$. Thus the functionals span, and composition gives $`\lambda_{p,u}\lambda_{q,v}=\lambda_{pq,u+v}`$. Transposing gives the diagonal formula of Proposition 7.4. For the full flag variety it reads
+
+```math
+\Delta_B[f]=\delta_{\mathrm{PGL}_n/B}(a',a'')\,f(a',b'+b'').
+```
+
+Corollary 7.2 and [HLQ2, Theorem 1.3] show that $`\mathrm{SL}_n`$ acts trivially on each block center. The operator presentation of the invariant center in [HLQ2, Propositions 4.8 and 5.2] therefore identifies the full block center with the dual algebra of Lemma 7.3. This proves Corollary 8.3.
+
+By [HLQ2, Corollary 1.2] the invariant cohomology is isomorphic as an algebra to the invariant center. Hence
+
+```math
+H^\bullet(\mathrm{Fl}_{ts}^P,\mathbb C)^{W_{\mathrm{ex}}}
+\cong Z(u_\zeta^\omega)\cong(\mathrm{DC}_n^{W_P})^\vee.
+```
+
+On each finite Schubert truncation the restriction of a translated cohomology class factors through a larger truncation. Thus the dual action preserves the direct limit of homology. Its coinvariants have finite-dimensional dual by Corollary 8.6. Duality now gives the coalgebra isomorphism of Corollary 8.7.

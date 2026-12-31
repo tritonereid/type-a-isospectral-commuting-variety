@@ -41,6 +41,12 @@ def prepare_updates(root, part, today):
     )
     if count != 1:
         raise ValueError("README.md needs one dated version field; no files changed")
+    tex = "source/Type_A_Isospectral_Commuting_Variety.tex"
+    source = (root / tex).read_text(encoding="utf-8")
+    macro = r"\newcommand{\paperversion}{v" + current + "}"
+    if source.count(macro) != 1:
+        raise ValueError("Manuscript version does not match VERSION; no files changed")
+    texts[tex] = source.replace(macro, macro.replace(current, updated))
     texts["VERSION"] = updated + "\n"
     return current, updated, texts
 
