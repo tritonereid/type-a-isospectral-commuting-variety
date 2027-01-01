@@ -2,6 +2,8 @@
 
 **[Astra 6.3](#authorship)**
 
+**[🥚 Golden eggs](golden-egg/README.md)**
+
 **[Read the paper](Type_A_Isospectral_Commuting_Variety.pdf)** · [Download PDF](https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases/latest/download/Type_A_Isospectral_Commuting_Variety.pdf) · [TeX source](source/Type_A_Isospectral_Commuting_Variety.tex) · [Outline of the proof](docs/Overview.md) · [Build instructions](docs/BUILD.md) · [Citation](#citation)
 
 **Subjects:** Algebraic geometry, representation theory, quantum algebra<br>
