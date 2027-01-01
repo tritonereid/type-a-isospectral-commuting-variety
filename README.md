@@ -8,13 +8,13 @@
 **Keywords:** Isospectral commuting variety, diagonal coinvariants, affine Springer fibers, small quantum groups<br>
 **Comments:** 16 pages
 
-**Version:** 1.1.2 · 31 December 2026 · [Version history](https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases)
+**Version:** 1.1.3 · 1 January 2027 · [Version history](https://github.com/tritonereid/type-a-isospectral-commuting-variety/releases)
 
 **Research draft.** The proofs await independent review. The manuscript makes no claim of priority.
 
 ## Abstract
 
-We prove that the isospectral commuting variety of a connected complex reductive group $`G`$ is normal exactly when every simple factor of $`[G,G]`$ has type $`A`$. In type $`A`$ the diagonal class of a partial flag variety defines a coproduct on the parabolic invariants of the zero fiber ring. The dual algebra is isomorphic to a block center of the small quantum group and to the invariant cohomology of the corresponding affine Spaltenstein fiber.
+We prove that the isospectral commuting variety of a connected complex reductive group $`G`$ is normal exactly when every simple factor of $`[G,G]`$ has type $`A`$. In type $`A`$ the diagonal class of a partial flag variety defines a coproduct on the parabolic invariants of the zero fiber ring. The dual algebra is isomorphic to a block center of the small quantum group and to the translation invariants in the ordinary cohomology of the corresponding affine Spaltenstein fiber.
 
 ## Main results
 
@@ -31,7 +31,7 @@ The letters refer to the introduction. The numbers refer to the statements in th
 | B. The zero fiber and diagonal coinvariants | Corollary 7.2 |
 | C. The dual product and the coproduct | Lemma 7.3, Proposition 7.4 and Example 7.5 |
 | C. Block centers and dimensions | Corollary 8.3 and Remark 8.4 |
-| D. Invariant cohomology and homology coinvariants | Corollaries 8.6 and 8.7 |
+| D. Lattice invariants and torus invariants | Corollaries 8.6 and 8.7 |
 
 ### A. Normality
 
@@ -95,19 +95,27 @@ For Lusztig’s divided power quantum group $`U_\zeta`$ this gives $`Z(u_\zeta)=
 \dim Z(u_\zeta)=\frac{1}{(n+1)\ell}\binom{(n+1)\ell}{n}.
 ```
 
-### D. Affine Springer fibers and block centers
+### D. Lattice invariants and torus invariants
 
-Let $`s`$ be regular diagonal in $`{𝔭𝔤𝔩}_n`$ and $`t`$ the loop parameter. Write $`\mathrm{Fl}_{ts}^P`$ for the affine Spaltenstein fiber of Definition 8.5. Let $`\check\Lambda`$ be the weight lattice of $`\mathrm{SL}_n`$ and $`W_{\mathrm{ex}}=\check\Lambda\rtimes{𝔖}_n`$. We use the left action by translations and monodromy.
+Let $`T\subset\mathrm{SL}_n`$ and $`T^\vee\subset\mathrm{PGL}_n`$ be the diagonal tori. The weight lattice $`\Lambda=X^*(T)`$ is the cocharacter lattice of $`T^\vee`$. Fix a regular diagonal $`s\in{𝔭𝔤𝔩}_n`$. On the affine Spaltenstein fiber $`\mathrm{Fl}_{ts}^P`$ of Definition 8.5, each $`\lambda\in\Lambda`$ acts by left multiplication by $`\lambda(t)`$. On the center and the zero fiber ring we restrict the $`\mathrm{SL}_n`$-actions to $`T`$.
 
-There are isomorphisms of ungraded algebras
+Theorem D gives isomorphisms of ungraded algebras
 
 ```math
-H^\bullet(\mathrm{Fl}_{ts}^P,\mathbb C)^{W_{\mathrm{ex}}}
-\cong Z(u_\zeta^\omega)
-\cong \bigl(\mathbb C[({𝔛}_n^\nu)_0]^{W_P}\bigr)^\vee.
+H^\bullet(\mathrm{Fl}_{ts}^P,\mathbb C)^\Lambda
+\cong Z(u_\zeta^\omega)^T
+\cong \bigl(\mathbb C[({𝔛}_n^\nu)_0]^{T\times W_P}\bigr)^\vee.
 ```
 
-Dually, $`H_\bullet(\mathrm{Fl}_{ts}^P,\mathbb C)_{W_{\mathrm{ex}}}\cong\mathrm{DC}_n^{W_P}`$ as coalgebras. The subscript denotes coinvariants for the dual action. The coproduct on homology comes from the diagonal.
+The left side consists of translation invariants in ordinary cohomology. Corollary 8.6 shows that the finite Weyl group acts trivially on this space by monodromy. Thus these invariants coincide with those for the extended affine Weyl group $`W_{\mathrm{ex}}=\Lambda\rtimes{𝔖}_n`$. By Corollaries 7.2 and 8.3 both $`T`$-actions are trivial.
+
+On homology the diagonal induces a coproduct on translation coinvariants. Corollary 8.7 identifies the resulting coalgebras
+
+```math
+H_\bullet(\mathrm{Fl}_{ts}^P,\mathbb C)_\Lambda
+\cong \mathbb C[({𝔛}_n^\nu)_0]^{T\times W_P}
+\cong\mathrm{DC}_n^{W_P}.
+```
 
 For the principal block, $`P`$ is a Borel subgroup. The fiber is the affine Springer fiber and the center has dimension $`(n+1)^{n-1}`$.
 
@@ -121,7 +129,7 @@ Run pdfLaTeX three times on the [single source file](source/Type_A_Isospectral_C
 
 ## Citation
 
-Astra 6.3, *Normality of the isospectral commuting variety*, v1.1.2 (2026). Research draft.
+Astra 6.3, *Normality of the isospectral commuting variety*, v1.1.3 (2027). Research draft.
 
 [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff)
 

@@ -4,7 +4,7 @@
 \usepackage[letterpaper,textwidth=6.68in,textheight=9.56in,hmarginratio=1:1,headheight=14pt,headsep=16pt,footskip=25pt]{geometry}
 \usepackage{amssymb,microtype}
 \usepackage[hidelinks]{hyperref}
-\newcommand{\paperversion}{v1.1.2}
+\newcommand{\paperversion}{v1.1.3}
 \hypersetup{
   pdftitle={Normality of the isospectral commuting variety},
   pdfauthor={Astra 6.3},
@@ -69,10 +69,10 @@ We prove that the isospectral commuting variety of a connected complex
 reductive group is normal if and only if every simple factor of its
 derived group is of type $A$. In type $A$ the diagonal class of a
 partial flag variety gives a coproduct on the parabolic invariants
-of the zero fiber ring. We identify the dual algebra with the
-invariant cohomology of an affine Spaltenstein fiber and with the
-corresponding block center of the small quantum group of
-$\mathfrak{sl}_n$ at a root of odd order $\ell>n$ prime to $n$.
+of the zero fiber ring. Its dual algebra identifies with the lattice
+invariants in the cohomology of an affine Spaltenstein fiber and with
+a block center of the small quantum group of $\mathfrak{sl}_n$ at a
+root of odd order $\ell>n$ prime to $n$.
 \end{abstract}
 \maketitle
 \vspace{-1.4\baselineskip}
@@ -201,9 +201,9 @@ In particular,
  \dim Z(u_\zeta)=\frac{1}{(n+1)\ell}\binom{(n+1)\ell}{n}.
 \]
 
-Let $\check\Lambda$ be the weight lattice of $\SL_n$ and
-$\Wex=\check\Lambda\rtimes\mathfrak S_n$. Fix a regular diagonal element
-$s\in\mathfrak{pgl}_n$ and let $t$ be the loop parameter.
+Let $T\subset\SL_n$ and $T^\vee\subset\PGL_n$ be the diagonal tori.
+Set $\Lambda=X^*(T)=X_*(T^\vee)$.
+Fix a regular $s\in\operatorname{Lie}(T^\vee)$ and let $t$ be the loop parameter.
 Let $\mathcal P\subset\PGL_n(\C[[t]])$ be the inverse image of $P$
 at $t=0$ and $\mathcal P^+$ that of its unipotent radical. The affine
 Spaltenstein fiber is
@@ -211,20 +211,21 @@ Spaltenstein fiber is
  \Fl_{ts}^P=\{g\mathcal P\in\PGL_n(\C((t)))/\mathcal P\mid
  \operatorname{Ad}(g^{-1})(ts)\in\operatorname{Lie}(\mathcal P^+)\}.
 \]
-We use the left action of $\Wex$ on cohomology by translations and
-monodromy. On homology we take coinvariants for the dual action
-and use the coproduct induced by the diagonal.
+Each $\lambda\in\Lambda$ acts by $g\mathcal P\mapsto\lambda(t)g\mathcal P$.
+The diagonal induces a coproduct on homology coinvariants.
+By Corollaries~C and~\ref{fiber}, $T$ acts trivially on the block center and the zero fiber ring.
 
 \begin{mainD}[Corollaries~\ref{affinecenter} and~\ref{homology}]
 There are isomorphisms of algebras
 \[
- H^\bullet(\Fl_{ts}^P,\C)^{\Wex}
- \cong Z(u_\zeta^\omega)
- \cong \bigl(\C[(\normalized)_0]^{W_P}\bigr)^\vee.
+ H^\bullet(\Fl_{ts}^P,\C)^\Lambda
+ \cong Z(u_\zeta^\omega)^T
+ \cong \bigl(\C[(\normalized)_0]^{T\times W_P}\bigr)^\vee.
 \]
-Dually, there is an isomorphism of coalgebras
+Dually, there are isomorphisms of coalgebras
 \[
- H_\bullet(\Fl_{ts}^P,\C)_{\Wex}\cong\DC_n^{W_P}.
+ H_\bullet(\Fl_{ts}^P,\C)_\Lambda
+ \cong\C[(\normalized)_0]^{T\times W_P}\cong\DC_n^{W_P}.
 \]
 \end{mainD}
 
@@ -233,7 +234,7 @@ affine Springer fiber and $\dim Z(u_\zeta^0)=(n+1)^{n-1}$.
 
 \section{The isospectral commuting variety and tensor covariants}
 
-Retain the notation $G,T,W,\mathfrak g,\mathfrak t$ of the introduction.
+Return to the connected reductive group $G$ with maximal torus $T$ and Weyl group $W$.
 
 \begin{definition}\label{isodef}
 The isospectral commuting variety $\mathfrak X_G$ is the reduced Zariski
@@ -1514,19 +1515,19 @@ $\mathfrak{sl}_n$ and $u_\zeta$ the simply connected small quantum group
 as in \cite[Section~3]{BBASV}. The adjoint action on $Z(u_\zeta)$ factors
 through quantum Frobenius and gives an action of $\SL_n$.
 
-Let $\check T\subset\SL_n$ and $T\subset\PGL_n$ be the diagonal tori.
+Let $T\subset\SL_n$ and $T^\vee\subset\PGL_n$ be the diagonal tori.
 Write
 \[
- \check\Lambda=X^*(\check T)=X_*(T)=\mathbb Z^n/\mathbb Z(1,\ldots,1),
- \qquad \Wex=\check\Lambda\rtimes\mathfrak S_n .
+ \Lambda=X^*(T)=X_*(T^\vee)=\mathbb Z^n/\mathbb Z(1,\ldots,1),
+ \qquad \Wex=\Lambda\rtimes\mathfrak S_n .
 \]
 For the upper triangular Borel the half sum $\rho$ of the positive
 roots is the class of $(n-1,n-2,\ldots,0)$.
 By \cite[Remark~4.3]{BBASV} the blocks are indexed by the orbits
-in $\check\Lambda$ for the action
+in $\Lambda$ for the action
 \[
  (\lambda,w)\bullet\mu=w(\mu+\rho)-\rho+\ell\lambda
- \qquad(\lambda,\mu\in\check\Lambda,\ w\in\mathfrak S_n).
+ \qquad(\lambda,\mu\in\Lambda,\ w\in\mathfrak S_n).
 \]
 Write $u_\zeta^\omega$ for the block of $\omega$.
 
@@ -1546,7 +1547,7 @@ $(\mathbb Z/\ell\mathbb Z)^n$ the permutation $w$ changes the chosen tuple
 by a constant tuple $(c,\ldots,c)$. Summing the entries gives $nc=0$.
 Since $\gcd(n,\ell)=1$, we have $c=0$. All entries lie between $0$
 and $\ell-1$, so $w$ fixes the tuple over $\mathbb Z$. Then
-$\ell\lambda=0$ in the free abelian group $\check\Lambda$, whence
+$\ell\lambda=0$ in the free abelian group $\Lambda$, whence
 $\lambda=0$. Conversely every permutation of equal entries fixes $\omega$.
 \end{remark}
 
@@ -1568,7 +1569,7 @@ in Theorem~\ref{normality} we have an isomorphism of $\SL_n$-modules
  Z(u_\zeta^\omega)^\vee\cong\C[(\normalized)_0]^{W_P}.
 \]
 The torus conventions agree since the root lattice has index $n$
-in $\check\Lambda$ and $(\ell,n)=1$ \cite[Section~3.6]{HLQ2}.
+in $\Lambda$ and $(\ell,n)=1$ \cite[Section~3.6]{HLQ2}.
 By Corollary~\ref{fiber} the action on the right is trivial.
 Thus $Z(u_\zeta^\omega)=Z(u_\zeta^\omega)^{\SL_n}$.
 
@@ -1597,7 +1598,7 @@ Let $P\subset\PGL_n$ correspond to the block $u_\zeta^\omega$
 as in Definition~\ref{blockdef}. Let $\mathcal P\subset\PGL_n(\C[[t]])$
 be the inverse image of $P$ under evaluation at $t=0$.
 Let $\mathcal P^+$ be the inverse image of the unipotent radical of $P$.
-Fix a regular $s\in\operatorname{Lie}(T)$.
+Fix a regular $s\in\operatorname{Lie}(T^\vee)$.
 
 \begin{definition}\label{affdef}
 The affine Spaltenstein
@@ -1613,75 +1614,69 @@ If $\operatorname{Ad}(g^{-1})(ts)$ is integral, its characteristic polynomial
 reduces to $X^n$ modulo $t$. An upper triangular matrix with this
 characteristic polynomial is strictly upper triangular.
 
-Take ordinary cohomology with complex coefficients by inverse limit
-over projective closed subschemes. On $H^\bullet(\Fl_{ts}^P,\C)$
-use the left action of $\Wex$ by
-lattice translations and Weyl group monodromy of \cite[Section~2.3.3]{BBASV}.
-Here $\lambda\in\check\Lambda$ acts by pullback under left multiplication
-by $\lambda(t)$, viewing $\lambda$ as a cocharacter of $T$.
+For $\lambda\in\Lambda$ write $t^\lambda=\lambda(t)\in T^\vee(\C((t)))$.
+Left multiplication by $t^\lambda$ preserves $\Fl_{ts}^P$ since it
+centralizes $ts$. We use pullback by translations on ordinary cohomology
+and pushforward on homology. These groups are the inverse and direct
+limits, respectively, over projective closed subschemes.
+Together with Weyl group monodromy the translations on cohomology
+give the left $\Wex$-action of \cite[Section~2.3.3]{BBASV}.
 
 \begin{corollary}\label{affinecenter}
-There are isomorphisms of ungraded algebras
+We have $H^\bullet(\Fl_{ts}^P,\C)^\Lambda=H^\bullet(\Fl_{ts}^P,\C)^{\Wex}$
+and isomorphisms of ungraded algebras
 \[
- H^\bullet(\Fl_{ts}^P,\C)^{\Wex}\cong Z(u_\zeta^\omega)
- \cong\bigl(\C[(\normalized)_0]^{W_P}\bigr)^\vee.
+ H^\bullet(\Fl_{ts}^P,\C)^\Lambda\cong Z(u_\zeta^\omega)^T
+ \cong\bigl(\C[(\normalized)_0]^{T\times W_P}\bigr)^\vee.
 \]
 \end{corollary}
 \begin{proof}
-Under $t=z^\ell$, the summand indexed by $\omega$ in
-\cite[Lemma~2.6 and Remark~4.3]{BBASV} is $\Fl_{ts}^P$.
-Translation by $\lambda$ becomes translation by $\ell\lambda$.
-Thus \cite[Corollary~1.2]{HLQ2} identifies the left hand side with
-$Z(u_\zeta^\omega)^{\SL_n}$ as an algebra.
-Apply Corollaries~\ref{centers} and~\ref{fiber}, using the coproduct
-of Proposition~\ref{coproduct} on the zero fiber.
+Set $t=z^\ell$. By \cite[Lemma~2.6 and Remark~4.3]{BBASV} the block
+of $\omega$ corresponds to $\Fl_{ts}^P$. Since $t^\lambda=z^{\ell\lambda}$,
+the translations in \cite[Theorem~4.1(b)]{BBASV} are precisely those
+of $\Lambda$ in the parameter $t$. We obtain algebra embeddings
+\[
+ H^\bullet(\Fl_{ts}^P,\C)^{\Wex}
+ \subseteq H^\bullet(\Fl_{ts}^P,\C)^\Lambda
+ \hookrightarrow Z(u_\zeta^\omega)^T .
+\]
+By \cite[Corollary~1.2 and Section~3.6]{HLQ2} and Corollary~\ref{centers},
+respectively,
+\[
+ \dim H^\bullet(\Fl_{ts}^P,\C)^{\Wex}
+ =\dim Z(u_\zeta^\omega)^{\SL_n}=\dim Z(u_\zeta^\omega)^T.
+\]
+Thus both arrows are isomorphisms. By Corollaries~\ref{centers}
+and~\ref{fiber}, the entire block center is dual to
+$\C[(\normalized)_0]^{T\times W_P}$ with the coproduct
+of Proposition~\ref{coproduct}.
+\end{proof}
 
 For $\omega=0$ the entries of $\rho$ are distinct modulo $\ell$.
 Thus $P=B$ and every $n_j$ equals one. By Remark~\ref{dimensions},
 $\dim Z(u_\zeta^0)=(n+1)^{n-1}$.
-\end{proof}
 
-Write $H_\bullet(\Fl_{ts}^P,\C)$ for the direct limit of the homology
-of the projective closed subschemes. Its full dual is ordinary cohomology
-by the universal coefficient theorem. We check that the transposed
-operators preserve this direct limit.
-
-Intersect $\Fl_{ts}^P$ with finite closed unions of Iwahori Schubert
-varieties. These intersections form a cofinal system. The affine pavings
-of \cite[Lemma~2.6(c)]{BBASV} give surjective restriction maps in
-ordinary and $T$-equivariant cohomology by the exact sequence of a pair.
-Each intersection is equivariantly formal, so equivariant restriction
-to its fixed points is injective by localization.
-
-Fix such an intersection and $w\in\Wex$. By \cite[Section~2.3.3]{BBASV}
-the fixed point values of a translated equivariant class on this
-intersection depend on only finitely many fixed point values of the
-original class. Choose a larger intersection containing these points.
-Thus translation followed by restriction factors through equivariant
-cohomology of the larger intersection. The map is semilinear for the
-finite Weyl group part of $w$. Reduction modulo positive-degree
-coefficients gives the same factorization in ordinary cohomology.
-Hence transposition preserves the direct limit. We let $w$ act on
-homology by the transpose of $w^{-1}$ and use a subscript $\Wex$ for
-coinvariants.
-
-The diagonal of $\Fl_{ts}^P$ induces the coproduct dual to cup
-product. The map to a point gives the counit.
+Write $H_\bullet(\Fl_{ts}^P,\C)_\Lambda$ for the quotient by the span
+of $(t^\lambda)_*c-c$ for $\lambda\in\Lambda$ and
+$c\in H_\bullet(\Fl_{ts}^P,\C)$. The diagonal and the map to a point
+induce the coproduct and counit on homology.
 
 \begin{corollary}\label{homology}
 There are isomorphisms of coalgebras
 \[
- H_\bullet(\Fl_{ts}^P,\C)_{\Wex}\cong Z(u_\zeta^\omega)^\vee
- \cong \C[(\normalized)_0]^{W_P}\cong\DC_n^{W_P}.
+ H_\bullet(\Fl_{ts}^P,\C)_\Lambda
+ \cong\bigl(Z(u_\zeta^\omega)^T\bigr)^\vee
+ \cong\C[(\normalized)_0]^{T\times W_P}\cong\DC_n^{W_P}.
 \]
 \end{corollary}
 \begin{proof}
-Each $w\in\Wex$ preserves cup product and the unit. Thus $w$ acts
-on homology by coalgebra automorphisms. After projection to
-coinvariants in both factors, $w\otimes w$ acts trivially.
-Hence the coproduct and counit descend. The full dual of the
-coinvariants is the invariant cohomology algebra, finite-dimensional
-by Corollary~\ref{affinecenter}. Dualize and apply Corollary~\ref{fiber}.
+The diagonal commutes with simultaneous translation on both factors.
+Hence the coproduct descends to coinvariants, as does the counit.
+By the universal coefficient theorem the full dual of the direct
+limit is ordinary cohomology. A functional factors through coinvariants
+exactly when its cohomology class is translation invariant.
+The dual product is cup product. By Corollary~\ref{affinecenter}
+this dual is finite-dimensional. Dualize and apply Corollary~\ref{fiber}.
 \end{proof}
 
 \begin{thebibliography}{BBASV}

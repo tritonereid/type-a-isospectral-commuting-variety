@@ -77,11 +77,17 @@ By apolarity, $`\lambda_{1,0}`$ spans the line of the partial Vandermonde. The c
 
 Corollary 7.2 and [HLQ2, Theorem 1.3] show that $`\mathrm{SL}_n`$ acts trivially on each block center. The operator presentation of the invariant center in [HLQ2, Propositions 4.8 and 5.2] therefore identifies the full block center with the dual algebra of Lemma 7.3. This proves Corollary 8.3.
 
-By [HLQ2, Corollary 1.2] the invariant cohomology is isomorphic as an algebra to the invariant center. Hence
+### Translation invariants
+
+Let $`T\subset\mathrm{SL}_n`$ be the diagonal torus. The lattice $`\Lambda=X^*(T)`$ acts on $`\mathrm{Fl}_{ts}^P`$ through the diagonal torus of $`\mathrm{PGL}_n`$. Under $`t=z^\ell`$ the translation $`\lambda(t)`$ becomes $`\lambda(z)^\ell`$. The block decomposition and the embedding of [BBASV, Lemma 2.6, Theorem 4.1(b) and Remark 4.3] give
 
 ```math
 H^\bullet(\mathrm{Fl}_{ts}^P,\mathbb C)^{W_{\mathrm{ex}}}
-\cong Z(u_\zeta^\omega)\cong(\mathrm{DC}_n^{W_P})^\vee.
+\subseteq H^\bullet(\mathrm{Fl}_{ts}^P,\mathbb C)^\Lambda
+\hookrightarrow Z(u_\zeta^\omega)^T,
+\qquad W_{\mathrm{ex}}=\Lambda\rtimes{𝔖}_n.
 ```
 
-On each finite Schubert truncation the restriction of a translated cohomology class factors through a larger truncation. Thus the dual action preserves the direct limit of homology. Its coinvariants have finite-dimensional dual by Corollary 8.6. Duality now gives the coalgebra isomorphism of Corollary 8.7.
+By [HLQ2, Corollary 1.2 and Section 3.6] the first term has the dimension of the $`\mathrm{SL}_n`$-invariant center. By Corollary 8.3 this is the whole block center, hence also the $`T`$-invariant center. Both arrows are therefore isomorphisms of algebras. This proves Corollary 8.6.
+
+The diagonal commutes with translations, so the diagonal coproduct descends to $`H_\bullet(\mathrm{Fl}_{ts}^P,\mathbb C)_\Lambda`$. Its full dual is the algebra of translation invariants in ordinary cohomology. It is finite-dimensional by Corollary 8.6. Duality gives Corollary 8.7, with the coproduct of Proposition 7.4 on the zero fiber.
